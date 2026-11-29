@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.29%",
     "time": 3738,
-    "timeDay": 3528,
-    "timeWeek": 3827,
-    "timeMonth": 3665,
+    "timeDay": 3265,
+    "timeWeek": 3684,
+    "timeMonth": 3645,
     "timeYear": 3871,
     "dailyMinutesDown": {
       "2026-03-05": 184,
@@ -74,7 +74,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/mvg.myqnapcloud.com.ico",
     "slug": "movega-removals-nas",
     "status": "down",
-    "uptime": "3.03%",
+    "uptime": "3.02%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "0.00%",
@@ -85,7 +85,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-11-28": 21,
+      "2026-11-29": 25,
+      "2026-11-28": 1440,
       "2026-11-27": 1440,
       "2026-11-26": 1440,
       "2026-11-25": 1440,
@@ -448,8 +449,7 @@
       "2025-12-03": 1440,
       "2025-12-02": 1440,
       "2025-12-01": 1440,
-      "2025-11-30": 1440,
-      "2025-11-29": 1440
+      "2025-11-30": 1440
     }
   },
   {
@@ -463,11 +463,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 143,
-    "timeDay": 440,
-    "timeWeek": 200,
-    "timeMonth": 120,
-    "timeYear": 144,
+    "time": 144,
+    "timeDay": 476,
+    "timeWeek": 254,
+    "timeMonth": 132,
+    "timeYear": 145,
     "dailyMinutesDown": {}
   },
   {
@@ -482,9 +482,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 174,
-    "timeDay": 110,
-    "timeWeek": 120,
-    "timeMonth": 185,
+    "timeDay": 164,
+    "timeWeek": 128,
+    "timeMonth": 187,
     "timeYear": 173,
     "dailyMinutesDown": {}
   }
