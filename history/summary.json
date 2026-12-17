@@ -6,10 +6,10 @@
     "slug": "movega-removals-website",
     "status": "down",
     "uptime": "99.70%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "99.29%",
+    "uptimeDay": "99.50%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.28%",
     "time": 3697,
     "timeDay": 3715,
     "timeWeek": 3623,
@@ -66,7 +66,7 @@
       "2026-09-02": 18,
       "2026-09-26": 787,
       "2026-09-27": 32,
-      "2026-12-17": 0
+      "2026-12-17": 7
     }
   },
   {
@@ -86,7 +86,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-17": 12,
+      "2026-12-17": 19,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
