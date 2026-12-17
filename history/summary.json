@@ -4,17 +4,17 @@
     "url": "https://www.movega.co.uk",
     "icon": "https://icons.duckduckgo.com/ip3/www.movega.co.uk.ico",
     "slug": "movega-removals-website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.70%",
-    "uptimeDay": "99.75%",
-    "uptimeWeek": "99.96%",
-    "uptimeMonth": "99.99%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
     "uptimeYear": "99.29%",
-    "time": 3695,
-    "timeDay": 3605,
-    "timeWeek": 3603,
-    "timeMonth": 3654,
-    "timeYear": 3865,
+    "time": 3697,
+    "timeDay": 3715,
+    "timeWeek": 3623,
+    "timeMonth": 3649,
+    "timeYear": 3864,
     "dailyMinutesDown": {
       "2026-03-05": 184,
       "2026-03-12": 20,
@@ -66,7 +66,7 @@
       "2026-09-02": 18,
       "2026-09-26": 787,
       "2026-09-27": 32,
-      "2026-12-16": 4
+      "2026-12-17": 0
     }
   },
   {
@@ -86,7 +86,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-16": 1178,
+      "2026-12-17": 12,
+      "2026-12-16": 1440,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -449,8 +450,7 @@
       "2025-12-21": 1440,
       "2025-12-20": 1440,
       "2025-12-19": 1440,
-      "2025-12-18": 1440,
-      "2025-12-17": 1440
+      "2025-12-18": 1440
     }
   },
   {
@@ -464,10 +464,10 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 153,
-    "timeDay": 315,
-    "timeWeek": 335,
-    "timeMonth": 281,
+    "time": 154,
+    "timeDay": 453,
+    "timeWeek": 359,
+    "timeMonth": 293,
     "timeYear": 156,
     "dailyMinutesDown": {}
   },
@@ -483,9 +483,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 171,
-    "timeDay": 89,
-    "timeWeek": 106,
-    "timeMonth": 127,
+    "timeDay": 108,
+    "timeWeek": 110,
+    "timeMonth": 126,
     "timeYear": 170,
     "dailyMinutesDown": {}
   }
