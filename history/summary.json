@@ -4,16 +4,16 @@
     "url": "https://www.movega.co.uk",
     "icon": "https://icons.duckduckgo.com/ip3/www.movega.co.uk.ico",
     "slug": "movega-removals-website",
-    "status": "down",
+    "status": "up",
     "uptime": "99.70%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "99.80%",
+    "uptimeDay": "99.80%",
+    "uptimeWeek": "99.77%",
     "uptimeMonth": "99.95%",
     "uptimeYear": "99.28%",
-    "time": 3723,
-    "timeDay": 3498,
-    "timeWeek": 3597,
-    "timeMonth": 3638,
+    "time": 3725,
+    "timeDay": 3519,
+    "timeWeek": 3600,
+    "timeMonth": 3640,
     "timeYear": 3856,
     "dailyMinutesDown": {
       "2026-03-05": 184,
@@ -67,7 +67,7 @@
       "2026-09-26": 787,
       "2026-09-27": 32,
       "2026-12-17": 20,
-      "2026-12-18": 0
+      "2026-12-18": 3
     }
   },
   {
@@ -87,7 +87,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-18": 214,
+      "2026-12-18": 217,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
       "2026-12-15": 1440,
