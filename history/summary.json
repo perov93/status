@@ -6,15 +6,15 @@
     "slug": "movega-removals-website",
     "status": "up",
     "uptime": "99.70%",
-    "uptimeDay": "99.85%",
-    "uptimeWeek": "99.79%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.81%",
     "uptimeMonth": "99.87%",
-    "uptimeYear": "99.27%",
-    "time": 3742,
-    "timeDay": 3444,
-    "timeWeek": 3609,
-    "timeMonth": 3618,
-    "timeYear": 3833,
+    "uptimeYear": "99.28%",
+    "time": 3743,
+    "timeDay": 3633,
+    "timeWeek": 3585,
+    "timeMonth": 3621,
+    "timeYear": 3832,
     "dailyMinutesDown": {
       "2026-03-05": 184,
       "2026-03-12": 20,
@@ -68,8 +68,7 @@
       "2026-09-27": 32,
       "2026-12-17": 20,
       "2026-12-20": 16,
-      "2026-12-21": 19,
-      "2026-12-27": 2
+      "2026-12-21": 19
     }
   },
   {
@@ -89,7 +88,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-27": 961,
+      "2026-12-28": 22,
+      "2026-12-27": 1440,
       "2026-12-26": 1440,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
@@ -452,8 +452,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   },
   {
@@ -467,11 +466,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 159,
-    "timeDay": 350,
-    "timeWeek": 374,
-    "timeMonth": 372,
-    "timeYear": 164,
+    "time": 160,
+    "timeDay": 466,
+    "timeWeek": 367,
+    "timeMonth": 373,
+    "timeYear": 165,
     "dailyMinutesDown": {}
   },
   {
@@ -485,9 +484,9 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 171,
-    "timeDay": 145,
-    "timeWeek": 148,
+    "time": 170,
+    "timeDay": 125,
+    "timeWeek": 139,
     "timeMonth": 131,
     "timeYear": 169,
     "dailyMinutesDown": {}
