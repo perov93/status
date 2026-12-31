@@ -4,16 +4,16 @@
     "url": "https://www.movega.co.uk",
     "icon": "https://icons.duckduckgo.com/ip3/www.movega.co.uk.ico",
     "slug": "movega-removals-website",
-    "status": "up",
+    "status": "down",
     "uptime": "99.70%",
-    "uptimeDay": "99.83%",
-    "uptimeWeek": "99.98%",
+    "uptimeDay": "99.97%",
+    "uptimeWeek": "100.00%",
     "uptimeMonth": "99.87%",
-    "uptimeYear": "99.27%",
+    "uptimeYear": "99.28%",
     "time": 3681,
-    "timeDay": 3122,
-    "timeWeek": 3508,
-    "timeMonth": 3608,
+    "timeDay": 2978,
+    "timeWeek": 3490,
+    "timeMonth": 3602,
     "timeYear": 3825,
     "dailyMinutesDown": {
       "2026-03-05": 184,
@@ -69,7 +69,7 @@
       "2026-12-17": 20,
       "2026-12-20": 16,
       "2026-12-21": 19,
-      "2026-12-30": 2
+      "2026-12-31": 0
     }
   },
   {
@@ -81,7 +81,7 @@
     "uptime": "2.93%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "1.38%",
+    "uptimeMonth": "0.00%",
     "uptimeYear": "0.00%",
     "time": 0,
     "timeDay": 0,
@@ -89,7 +89,8 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-30": 1224,
+      "2026-12-31": 25,
+      "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -452,8 +453,7 @@
       "2026-01-04": 1440,
       "2026-01-03": 1440,
       "2026-01-02": 1440,
-      "2026-01-01": 1440,
-      "2025-12-31": 1440
+      "2026-01-01": 1440
     }
   },
   {
@@ -467,11 +467,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 161,
-    "timeDay": 400,
-    "timeWeek": 387,
-    "timeMonth": 373,
-    "timeYear": 166,
+    "time": 162,
+    "timeDay": 289,
+    "timeWeek": 388,
+    "timeMonth": 370,
+    "timeYear": 167,
     "dailyMinutesDown": {}
   },
   {
@@ -486,9 +486,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 170,
-    "timeDay": 144,
-    "timeWeek": 118,
-    "timeMonth": 128,
+    "timeDay": 67,
+    "timeWeek": 113,
+    "timeMonth": 126,
     "timeYear": 168,
     "dailyMinutesDown": {}
   }
